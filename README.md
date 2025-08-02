@@ -176,14 +176,21 @@ VIDEO_CONFIG = {
 ## 🧪 Testing
 
 ```bash
-# Test individual components
-python test_ai_provider.py      # Test AI integration
-python test_video_creator.py    # Test video generation
-python test_youtube_posting.py  # Test YouTube upload
-python test_blogger_posting.py  # Test blog integration
+# Core functionality tests
+python test_ai_provider.py       # Test AI integration with failover
+python test_minimal.py           # Quick component loading test
+python quick_test.py             # OAuth and basic functionality test
 
-# Run minimal test
-python test_minimal.py
+# Platform-specific tests  
+python test_blogger_posting.py   # Test blog integration
+python test_youtube_posting.py   # Test YouTube upload
+
+# Video creation tests
+python test_optimized_video.py   # Test video generation
+python test_upload.py            # Test direct video upload
+
+# Agent system tests
+python test_agents.py            # Test individual agents
 ```
 
 ## 📊 Performance Metrics
